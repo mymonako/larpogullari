@@ -1,22 +1,19 @@
 {
   "records": [
     {
-      "id": "mrr_194206",
+      "id": "LRP-8F2A-91C4-4C91",
       "recognized_name": "Monako",
-      "license_expiry": "2027-06-22",
-      "status": "active"
+      "license_expiry": "2027-06-22" -- YYYY-MM-DD
     },
     {
-      "id": "mrr_839174",
+      "id": "LRP-8F2A-91C4-4C91",
       "recognized_name": "Venedik",
-      "license_expiry": "2027-09-15",
-      "status": "active"
+      "license_expiry": "2027-09-15" -- YYYY-MM-DD
     },
     {
-      "id": "mrr_491628",
+      "id": "LRP-8F2A-91C4-4C91",
       "recognized_name": "Atlantis",
-      "license_expiry": "2028-01-30",
-      "status": "active"
+      "license_expiry": "2028-01-30" -- YYYY-MM-DD
     }
   ]
 }
