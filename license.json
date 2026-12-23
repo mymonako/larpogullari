@@ -14,6 +14,11 @@
       "id": "LRP-E08D-4C0C-A794",
       "recognized_name": "Worse",
       "license_expiry": "2027-06-22" -- YYYY-MM-DD
+    },
+    {
+      "id": "LRP-0BFE-2328-42F6",
+      "recognized_name": "KRYHON",
+      "license_expiry": "2027-06-22" -- YYYY-MM-DD
     }
   ]
 }
