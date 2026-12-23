@@ -19,6 +19,16 @@
       "id": "LRP-0BFE-2328-42F6",
       "recognized_name": "KRYHON",
       "license_expiry": "2027-06-22" -- YYYY-MM-DD
+    },
+    {
+      "id": "LRP-473D-7C43-DD26",
+      "recognized_name": "Zephyr",
+      "license_expiry": "2027-06-22" -- YYYY-MM-DD
+    },
+    {
+      "id": "LRP-39F9-D4C4-93A4",
+      "recognized_name": "LegendArrow",
+      "license_expiry": "2027-06-22" -- YYYY-MM-DD
     }
   ]
 }
